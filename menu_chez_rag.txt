@@ -1,0 +1,48 @@
+
+🍕 BIENVENUE CHEZ RAG - Le Restaurant de l'Intelligence Artificielle 🤖
+═══════════════════════════════════════════════════════════════════════
+
+🥗 ENTRÉES
+──────────
+- Salade Vector : Laitue croquante, tomates cerises, embeddings de parmesan. 8€
+- Soupe du Jour : Velouté de données fraîches du matin. 6€
+- Carpaccio de Tokens : Fines tranches de texte, huile d'olive première pression. 12€
+
+🍝 PLATS PRINCIPAUX  
+───────────────────
+- Lasagnes Neuronales : Couches de pâtes fraîches, béchamel d'attention, bolognaise maison. 16€
+- Poulet Transformer : Suprême de poulet rôti, sauce aux herbes, purée de pommes de terre. 18€
+- Risotto al Embedding : Riz arborio, champignons des bois, parmesan 24 mois. 15€
+- Burger GPT : Steak haché 180g, cheddar, bacon croustillant, frites maison. 14€
+
+🐟 POISSONS
+───────────
+- Saumon BERT : Pavé de saumon grillé, légumes de saison, sauce citron. 20€
+- Cabillaud Fine-Tuné : Dos de cabillaud, risotto aux asperges. 22€
+
+🧁 DESSERTS
+───────────
+- Tiramisu Langchain : Notre recette secrète, café arabica, mascarpone. 8€
+- Crème Brûlée Claude : Vanille de Madagascar, caramélisée minute. 7€
+- Tarte aux Pommes OpenAI : Pommes caramélisées, pâte feuilletée, glace vanille. 9€
+- Mousse au Chocolat : Chocolat noir 70%, chantilly maison. 7€
+
+🍷 BOISSONS
+───────────
+- Eau plate/gazeuse : 3€
+- Coca-Cola, Orangina : 4€
+- Café expresso : 2€
+- Verre de vin (rouge/blanc) : 6€
+
+📋 INFORMATIONS PRATIQUES
+─────────────────────────
+- Ouverture : Du mardi au dimanche, 12h-14h30 et 19h-22h30
+- Fermé le lundi
+- Réservation conseillée le week-end
+- Animaux acceptés en terrasse
+- Parking gratuit à 50m
+- Menu enfant disponible : 10€ (plat + dessert + boisson)
+
+👨‍🍳 Notre chef : Jean-Pierre "JP" Algorithm, formé chez Google DeepMind Cuisine
+
+⭐ Spécialité de la maison : Les Lasagnes Neuronales - Un classique depuis 2023 !

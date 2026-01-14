@@ -1,0 +1,20 @@
+# Dépendances pour apprendre LangChain avec Gemini
+langchain>=0.1.0
+langchain-google-genai>=1.0.0
+langchain-community>=0.0.20
+python-dotenv>=1.0.0
+
+# Pour les embeddings et la recherche vectorielle (RAG)
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+langchain-huggingface>=1.0.0
+
+# Pour les output parsers avec validation
+pydantic>=2.0.0
+
+# Utilitaires
+tiktoken>=0.5.0
+
+# Jupyter Notebooks
+jupyter>=1.0.0
+ipykernel>=7.0.0
